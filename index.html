@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>New Year Surprise 2027</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-decor" id="decor"></div>
+
+    <!-- PASSWORD PAGE -->
+    <section class="page active" id="loginPage">
+
+        <div class="login-card">
+
+            <div class="small-bow">🎀</div>
+
+            <h2>hallo sayangggku Arisha!!</h2>
+            <p>ada kejutan untuk awak hari ini 🤍</p>
+
+            <p class="small-text">
+                cuba masukkan passwordnya dulu hihi
+            </p>
+
+            <div class="password-display" id="passwordDisplay">
+                <span>♡</span>
+                <span>♡</span>
+                <span>♡</span>
+                <span>♡</span>
+            </div>
+
+            <div class="keypad">
+
+                <button onclick="pressKey('1')">1</button>
+                <button onclick="pressKey('2')">2</button>
+                <button onclick="pressKey('3')">3</button>
+
+                <button onclick="pressKey('4')">4</button>
+                <button onclick="pressKey('5')">5</button>
+                <button onclick="pressKey('6')">6</button>
+
+                <button onclick="pressKey('7')">7</button>
+                <button onclick="pressKey('8')">8</button>
+                <button onclick="pressKey('9')">9</button>
+
+                <button class="empty-key" disabled></button>
+                <button onclick="pressKey('0')">0</button>
+                <button onclick="deleteKey()">⌫</button>
+
+            </div>
+
+            <p class="error" id="errorMessage"></p>
+
+            <p class="hint">clue: tahun depan ♡</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- UNLOCK PAGE -->
+    <section class="page" id="welcomePage">
+
+        <div class="welcome-content">
+
+            <div class="character">🐥</div>
+
+            <h1>WAAAAAH!!</h1>
+
+            <h2>berhasil dibukaaa 🎉</h2>
+
+            <p>
+                ternyata kamu masih ingat passwordnya hihi 🤍
+            </p>
+
+            <button class="main-button" onclick="showPage('surprisePage')">
+                tap disini sayang ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FIRST SURPRISE -->
+    <section class="page" id="surprisePage">
+
+        <div class="welcome-content">
+
+            <div class="character">🐥</div>
+
+            <h1>HAPPY NEW YEAR 2027!!</h1>
+
+            <h2>sayanggg!!</h2>
+
+            <p>
+                Tahun baru, cerita baru, harapan baru.
+                Semoga tahun ini membawa banyak perkara indah!
+            </p>
+
+            <button class="main-button" onclick="showPage('message1')">
+                next surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE 1 -->
+    <section class="page message-page" id="message1">
+
+        <div class="message-card">
+
+            <h1>HAPPY NEW YEAR</h1>
+            <h2>SAYANGGG!!</h2>
+
+            <p>
+                Selamat tahun baru! Semoga tahun ini menjadi
+                permulaan kepada banyak perkara baik.
+                Semoga segala impian yang diinginkan dapat
+                dicapai satu demi satu.
+            </p>
+
+            <p>
+                Teruskan menjadi seseorang yang kuat,
+                baik hati dan sentiasa bersemangat.
+                Jangan lupa untuk menghargai setiap
+                perjalanan dalam hidup.
+            </p>
+
+            <button class="main-button" onclick="nextPage()">
+                next surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE 2 -->
+    <section class="page message-page" id="message2">
+
+        <div class="message-card">
+
+            <h1>2027 ✨</h1>
+
+            <p>
+                Tahun baru bermaksud peluang baru.
+                Jangan terlalu risau tentang perkara
+                yang belum berlaku.
+            </p>
+
+            <p>
+                Ambil satu langkah pada satu masa.
+                Semoga setiap usaha membuahkan hasil
+                dan setiap hari membawa kebahagiaan.
+            </p>
+
+            <button class="main-button" onclick="nextPage()">
+                next surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE 3 -->
+    <section class="page message-page" id="message3">
+
+        <div class="message-card">
+
+            <h1>NEW CHAPTER 🤍</h1>
+
+            <p>
+                Semoga tahun ini dipenuhi dengan
+                gelak tawa, kenangan indah dan
+                pengalaman yang tidak dapat dilupakan.
+            </p>
+
+            <p>
+                Terima kasih kerana menjadi sebahagian
+                daripada cerita yang indah.
+                Semoga kita semua terus berkembang
+                menjadi lebih baik.
+            </p>
+
+            <button class="main-button" onclick="nextPage()">
+                next surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE 4 -->
+    <section class="page message-page" id="message4">
+
+        <div class="message-card">
+
+            <h1>YOUR WISHES ✨</h1>
+
+            <p>
+                Semoga segala urusan dipermudahkan,
+                kesihatan sentiasa terjaga dan
+                rezeki sentiasa mencukupi.
+            </p>
+
+            <p>
+                Semoga tahun 2027 menjadi tahun
+                yang penuh dengan kejayaan,
+                ketenangan dan kebahagiaan.
+            </p>
+
+            <button class="main-button" onclick="nextPage()">
+                next surprise ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL PAGE -->
+    <section class="page" id="finalPage">
+
+        <div class="welcome-content">
+
+            <div class="final-character">🐥</div>
+
+            <h1>CHEERS TO 2027!!</h1>
+
+            <p>
+                Here's to new beginnings,
+                beautiful memories and endless possibilities.
+            </p>
+
+            <h2>LET'S MAKE 2027 UNFORGETTABLE!!</h2>
+
+            <button class="main-button" onclick="replay()">
+                replay ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        <span>✦ Made with love from Mas Irfan yang kacak✦</span>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
